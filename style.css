@@ -1,0 +1,74 @@
+body {
+            font-family: 'Fredoka', sans-serif;
+            background-color: #f0f9ff;
+            touch-action: manipulation; /* Melhora resposta ao toque */
+        }
+        
+        /* Animação para letras corretas */
+        .pop-in {
+            animation: pop 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        @keyframes pop {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        /* Animação de sucesso (pulo) */
+        .bounce {
+            animation: bounce 1s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        /* Estilo dos slots de letras */
+        .letter-slot {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            color: #cbd5e1; /* Cinza claro (placeholder) */
+            background-color: #fff;
+        }
+
+        .letter-slot.active {
+            border-color: #3b82f6;
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.3);
+            color: #94a3b8; /* Um pouco mais escuro para mostrar foco */
+        }
+
+        .letter-slot.filled {
+            background-color: #dbeafe; /* Fundo Azul claro */
+            border-color: #2563eb;
+            color: #1e40af; /* Texto Azul escuro final */
+            box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+        }
+
+        /* Teclas do teclado */
+        .key-btn {
+            box-shadow: 0 4px 0 #cbd5e1;
+            transition: all 0.1s;
+        }
+        .key-btn:active {
+            transform: translateY(4px);
+            box-shadow: 0 0 0 #cbd5e1;
+        }
+        .key-btn.correct {
+            background-color: #86efac;
+            box-shadow: 0 4px 0 #4ade80;
+            border-color: #22c55e;
+        }
+        .key-btn.wrong {
+            background-color: #fca5a5;
+            box-shadow: 0 4px 0 #f87171;
+            animation: shake 0.5s;
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-5px); }
+            75% { transform: translateX(5px); }
+        }
