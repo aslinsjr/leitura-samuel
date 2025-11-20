@@ -16,13 +16,11 @@
             { word: "LEÃO", emoji: "🦁", syllables: ["LE", "ÃO"] },
             { word: "ROBÔ", emoji: "🤖", syllables: ["RO", "BÔ"] },
             { word: "AVIÃO", emoji: "✈️", syllables: ["A", "VI", "ÃO"] },
-            
-            // Novas Palavras
             { word: "VACA", emoji: "🐄", syllables: ["VA", "CA"] },
             { word: "RATO", emoji: "🐭", syllables: ["RA", "TO"] },
             { word: "OVO", emoji: "🥚", syllables: ["O", "VO"] },
             { word: "PÉ", emoji: "🦶", syllables: ["PÉ"] },
-            { word: "FOCA", emoji: "🦭", syllables: ["FO", "CA"] },
+            { word: "CAMARÃO", emoji: "🦐", syllables: ["CA", "MA", "RÃO"] },
             { word: "URSO", emoji: "🐻", syllables: ["UR", "SO"] },
             { word: "GIRAFA", emoji: "🦒", syllables: ["GI", "RA", "FA"] },
             { word: "ZEBRA", emoji: "🦓", syllables: ["ZE", "BRA"] },
@@ -31,7 +29,6 @@
             { word: "PIPOCA", emoji: "🍿", syllables: ["PI", "PO", "CA"] },
             { word: "CAIXA", emoji: "📦", syllables: ["CAI", "XA"] },
             { word: "DEDO", emoji: "👆", syllables: ["DE", "DO"] },
-            { word: "JANELA", emoji: "🪟", syllables: ["JA", "NE", "LA"] },
             { word: "SUCO", emoji: "🧃", syllables: ["SU", "CO"] },
             { word: "VELA", emoji: "🕯️", syllables: ["VE", "LA"] },
             { word: "XÍCARA", emoji: "☕", syllables: ["XÍ", "CA", "RA"] },
